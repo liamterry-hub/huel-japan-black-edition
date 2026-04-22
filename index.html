@@ -1,0 +1,1256 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Huel ブラックエディション – 低糖質・高たんぱく質完全栄養食</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+JP:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  @font-face{font-family:'Suisse Intl';src:local('SuisseIntl-Medium'),local('Suisse Intl Medium');font-weight:500;font-style:normal}
+  @font-face{font-family:'Suisse Intl';src:local('SuisseIntl-Regular'),local('Suisse Intl Regular');font-weight:400;font-style:normal}
+  @font-face{font-family:"Suisse Int'l Mono";src:local("SuisseIntlMono-Regular"),local("Suisse Int'l Mono Regular");font-weight:400;font-style:normal}
+</style>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--huel-black:#000;--huel-white:#fff;--huel-green:#C7F1C5;--huel-green-dark:#386641;--huel-grey-light:#f5f5f5;--huel-grey-medium:#e0e0e0;--huel-grey-text:#6e6e6e;--huel-grey-border:#d4d4d4;--huel-blue:#2563EB;--huel-blue-light:#DBEAFE;--font-main:'Suisse Intl','Noto Sans JP','Inter',-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-mono:"Suisse Int'l Mono",'Courier New',monospace;--max-width:1440px;--radius:12px;--tracking:-0.01em;}
+body{font-family:var(--font-main);background:#fff;color:var(--huel-black);line-height:1.6;letter-spacing:var(--tracking);-webkit-font-smoothing:antialiased;overflow-x:hidden;scroll-behavior:smooth}
+.page-wrapper{width:100%;background:var(--huel-white);min-height:100vh;overflow-x:hidden;word-wrap:break-word}
+@media(max-width:480px){body{background:var(--huel-white)}}
+.header{display:flex;justify-content:center;align-items:center;padding:20px;border-bottom:1px solid var(--huel-grey-medium);position:sticky;top:0;background:var(--huel-black);z-index:100}
+.header-logo{height:40px}
+.hero{width:100%;position:relative}
+.hero{position:relative;background:#f5f2ec}
+.hero-main-img{width:100%;height:100%;display:block;object-fit:contain;object-position:top center}
+.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;background:#fff;border:none;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:10;box-shadow:0px 2px 4px 0px rgba(75,75,75,0.12);transition:opacity .15s;padding:0}
+.hero-arrow:hover{opacity:.85}
+.hero-arrow.hidden{opacity:0;pointer-events:none}
+.hero-arrow-left{left:16px}
+.hero-arrow-right{right:16px}
+.hero-arrow svg{width:20px;height:20px;color:#0c0c0d}
+.hero-dots{position:absolute;bottom:16px;left:0;display:flex;justify-content:flex-start;align-items:center;gap:6px;padding-left:20px;z-index:5}
+.hero-dot{width:7px;height:7px;border-radius:3.5px;background:rgba(0,0,0,0.25);cursor:pointer;transition:background .2s;flex-shrink:0}
+.hero-dot.active{background:rgba(0,0,0,0.7)}
+.review-bar{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:400;color:#2d2d2e;margin-bottom:8px;flex-wrap:wrap}
+.review-stars{display:flex;gap:1px}
+.review-star{width:18px;height:18px;color:#FFB800}
+.content{padding:20px 20px 0}
+.product-title{font-size:42px;font-weight:500;line-height:1.12;letter-spacing:-0.84px;margin-bottom:4px;color:#0c0c0d}
+.product-subtitle{font-size:16px;font-weight:400;color:#2d2d2e;line-height:1.4;margin-bottom:16px}
+.benefits-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px 16px;background:#f5f2ec;border-radius:8px;padding:12px;margin-bottom:20px}
+.benefit-item{display:flex;align-items:center;gap:8px}
+.benefit-icon{width:20px;height:20px;flex-shrink:0;object-fit:contain;display:block}
+.benefit-sprite{width:24px;height:24px;flex-shrink:0;background-image:url('https://www.figma.com/api/mcp/asset/aec83b13-37b9-40a0-8348-40af90e093ef');background-size:405px 162px;background-repeat:no-repeat}
+.benefit-item span{font-size:14px;font-weight:400;color:#2d2d2e;line-height:1.4;font-family:var(--font-main)}
+.section-label{font-size:18px;font-weight:500;line-height:1.4;margin-bottom:14px;color:#0c0c0d}
+.section-label span{font-weight:400;color:#6e6e6e}
+/* ── Flavour Cards ── */
+.flv-rows-wrapper{margin:0 0 20px}
+.flv-row{margin-bottom:20px}
+.flv-row-header{display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.flv-row-title{font-size:14px;font-weight:500;color:#0c0c0d;line-height:1.4;font-family:var(--font-main)}
+.flv-row-badge{background:linear-gradient(103deg,rgb(64,121,75) 0%,rgb(56,102,65) 100%);color:#fff;font-family:var(--font-main);font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:0.96px;padding:4px 6px;border-radius:4px;line-height:1}
+.flv-cards-outer{position:relative}
+.flv-cards-outer::after{content:'';position:absolute;top:0;right:0;width:48px;height:100%;background:linear-gradient(to right,rgba(255,255,255,0),rgba(255,255,255,1));pointer-events:none;z-index:2;transition:opacity .2s}
+.flv-cards-outer.at-end::after{opacity:0}
+.flv-scroll-arrow{position:absolute;right:4px;top:50%;transform:translateY(-70%);z-index:3;background:none;border:none;cursor:pointer;padding:4px;display:flex;align-items:center;justify-content:center;transition:opacity .2s}
+.flv-scroll-arrow.hidden{opacity:0;pointer-events:none}
+.flv-cards-scroll{display:flex;overflow-x:auto;scrollbar-width:none;gap:24px;padding:20px 4px 4px}
+.flv-cards-scroll::-webkit-scrollbar{display:none}
+.flv-card{display:flex;flex-direction:column;align-items:center;flex-shrink:0;width:72px;position:relative;min-height:137px}
+.flv-card-img-wrap{position:relative;width:72px;height:72px;flex-shrink:0}
+.flv-card-img-wrap img{width:68px;height:68px;border-radius:34px;object-fit:cover;display:block;margin:2px}
+.flavour-item.detail-active .flv-card-img-wrap img{outline:2px solid #0c0c0d;outline-offset:2px}
+.flv-card-img-wrap img{cursor:pointer}
+.flv-info-btn{position:absolute;top:0;right:0;width:20px;height:20px;border-radius:50%;background:#fff;border:none;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:2px;box-shadow:0 0 0 1px rgba(0,0,0,.1)}
+.flv-info-btn:hover{background:#f5f5f5}
+.flavour-item.detail-active .flv-info-btn{background:#0c0c0d;box-shadow:none}
+.flavour-item.detail-active .flv-info-btn svg{display:none}
+.flavour-item.detail-active .flv-info-btn::after{content:'×';color:#fff;font-size:13px;font-weight:400;line-height:1;font-family:var(--font-main)}
+.flv-card-add-btn{width:28px;height:28px;border-radius:50%;background:#0c0c0d;color:#fff;border:none;cursor:pointer;font-size:18px;font-weight:300;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--font-main);flex:none;margin-top:auto}
+.flv-card-add-btn:hover{opacity:.8}
+.flavour-item.has-qty .flv-card-add-btn{display:none}
+.flv-card-stepper{display:none;align-items:center;gap:0;justify-content:center;margin-top:auto;background:#efefef;border-radius:999px;height:28px;padding:0 2px}
+.flavour-item.has-qty .flv-card-stepper{display:flex}
+.flv-card-stepper button{width:24px;height:24px;background:none;border:none;color:#0c0c0d;cursor:pointer;font-size:18px;font-weight:300;line-height:1;display:flex;align-items:center;justify-content:center;padding:0;font-family:var(--font-main);flex:none}
+.flv-card-stepper-qty{font-size:12px;font-weight:600;color:#0c0c0d;text-align:center;min-width:18px;font-family:var(--font-main)}
+.flv-card-name{font-size:10px;font-weight:700;color:#0c0c0d;text-align:center;letter-spacing:-0.016em;line-height:1.2;font-family:var(--font-main);margin-top:8px}
+.flavour-qty-badge{display:none}
+.flv-top-badge{position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:#0c0c0d;color:#fff;font-size:7.5px;font-weight:700;text-transform:uppercase;letter-spacing:-0.016em;border-radius:100px;padding:2px 6px;white-space:nowrap;font-family:var(--font-main);z-index:1}
+.flv-detail-img{display:none;width:calc(100% + 40px);margin-left:-20px;margin-right:-20px;border-radius:0;margin-top:12px}
+.flv-detail-img.visible{display:block}
+.flv-more-btn{display:none}
+.cart-summary{display:none;background:var(--huel-grey-light);border-radius:var(--radius);padding:14px 16px;margin-bottom:20px}
+.cart-summary.visible{display:block}
+.cart-summary-title{font-size:13px;font-weight:700;margin-bottom:8px}
+.cart-summary-items{display:flex;flex-direction:column;gap:4px}
+.cart-summary-item{display:flex;justify-content:space-between;font-size:12px;font-weight:500;color:#555}
+.cart-summary-total{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin-top:8px;padding-top:8px;border-top:1px solid var(--huel-grey-medium)}
+.purchase-section{background:#f9f8f6;border-radius:12px;padding:16px;margin-bottom:16px;position:relative}
+.purchase-section-header{display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.purchase-off-badge{position:absolute;top:0;right:8px;transform:translateY(-50%);background:linear-gradient(87.7deg,rgb(199,241,197),rgb(203,246,208),rgb(163,230,176));border-radius:8px;font-size:12px;font-weight:500;color:#1a6e2e;padding:3px 8px;font-family:var(--font-main);white-space:nowrap;pointer-events:none}
+.purchase-toggle{background:#ececed;border-radius:8px;padding:0;display:flex;gap:0;margin-bottom:20px}
+.purchase-btn{flex:1;padding:8px 8px 10px;border:1.5px solid transparent;border-radius:6px;background:transparent;cursor:pointer;text-align:center;transition:all .15s;font-family:var(--font-main);position:relative;display:flex;flex-direction:column;align-items:center;gap:2px}
+.purchase-btn.active{background:#fff;border-color:#0c0c0d}
+.purchase-btn-icon{width:28px;height:28px;flex-shrink:0;color:#0c0c0d;margin-bottom:2px;display:block}
+.purchase-btn-label{font-size:14px;font-weight:500;display:block;color:#0c0c0d}
+.purchase-btn-price{font-size:17px;font-weight:500;display:block;color:#0c0c0d}
+.purchase-btn-per{font-size:12px;color:#6e6e6e;display:block;font-weight:400}
+.purchase-btn-badge{display:none}
+.sub-perks{display:none;flex-direction:column;gap:8px;margin-bottom:20px;align-items:center}
+.sub-perks.visible{display:flex}
+.sub-perk-item{display:flex;align-items:center;gap:6px;font-size:13px;color:#2d2d2e;font-family:var(--font-main);line-height:1.4}
+.sub-perk-item svg{width:18px;height:18px;flex-shrink:0}
+.sub-frequency{display:none;border:1px solid #4b4b4b;border-radius:8px;min-height:40px;padding:8px 16px;align-items:center;justify-content:space-between;margin-bottom:20px;font-size:14px;font-weight:400;color:#0c0c0d;font-family:var(--font-main);cursor:pointer}
+.sub-frequency.visible{display:flex}
+.sub-frequency svg{width:16px;height:16px;flex-shrink:0;color:#0c0c0d}
+.progress-section{display:block;margin-bottom:28px;padding:0 4px}
+.progress-bar-wrap{position:relative;padding-top:40px}
+.progress-badge{display:inline-flex;align-items:center;gap:4px;padding:5px 10px;border-radius:100px;font-size:11px;font-weight:700;background:var(--huel-grey-light);color:var(--huel-black);border:1.5px solid var(--huel-grey-medium);position:absolute;top:0;transform:translateX(-50%);white-space:nowrap;z-index:1}
+.progress-badge::after{content:'';position:absolute;bottom:-5px;left:50%;transform:translateX(-50%) rotate(45deg);width:8px;height:8px;background:inherit;border-right:1.5px solid var(--huel-grey-medium);border-bottom:1.5px solid var(--huel-grey-medium)}
+.progress-badge.unlocked{background:var(--huel-green);border-color:var(--huel-green)}
+.progress-badge.unlocked::after{border-color:var(--huel-green)}
+.progress-badge svg{width:14px;height:14px}
+#badge-shipping{left:50%}
+#badge-freeship{right:0;left:auto;transform:none}
+#badge-freeship::after{left:auto;right:14px;transform:rotate(45deg)}
+.progress-track{width:100%;height:8px;background:var(--huel-grey-medium);border-radius:100px;overflow:hidden;position:relative}
+.progress-fill{height:100%;border-radius:100px;transition:width .4s,background .4s;background:linear-gradient(90deg,var(--huel-green),var(--huel-green-dark));min-width:0}
+.progress-fill.below-mov{background:linear-gradient(90deg,#D4A843,#B8922E)}
+.progress-labels{display:flex;justify-content:space-between;margin-top:6px;position:relative}
+.progress-label{font-size:11px;font-weight:600;color:var(--huel-grey-text);position:absolute;transform:translateX(-50%)}
+.progress-label-mov{left:50%}
+.progress-label-freeship{right:0;left:auto;transform:none}
+.shipping-callout{display:none;align-items:center;justify-content:center;gap:6px;margin-top:28px;font-size:12px;font-weight:600;text-align:center}
+.shipping-callout.visible{display:flex}
+.shipping-callout.free{color:var(--huel-green-dark)}
+.shipping-callout.threshold{color:var(--huel-grey-text)}
+.shipping-callout svg{width:16px;height:16px;flex-shrink:0}
+.shipping-img-wrapper{width:calc(100% + 40px);margin:0 -20px 20px;overflow:hidden;position:relative}
+.shipping-img{width:100%;display:block;border-radius:0;margin-top:-18%;margin-bottom:-18%}
+.inline-cta-btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;background:#0c0c0d;color:#fff;font-size:15px;font-weight:500;border-radius:999px;text-decoration:none;text-align:center;transition:opacity .15s;font-family:var(--font-main);margin-bottom:16px}
+.inline-cta-btn:hover{opacity:.85}
+.inline-cta-btn.disabled{background:#ececed!important;color:#6e6e6e!important;pointer-events:none;cursor:default;opacity:1!important}
+.payment-icons{display:flex;justify-content:center;gap:6px;margin-bottom:40px;align-items:center;flex-wrap:wrap}
+.payment-icon-card{width:58px;height:38px;background:var(--huel-white);border:1px solid var(--huel-grey-medium);border-radius:6px;display:flex;align-items:center;justify-content:center;padding:3px}
+.payment-icon-card img{max-width:100%;max-height:100%;object-fit:contain}
+.left-cta-bar{background:var(--huel-white);border-top:1px solid var(--huel-grey-medium);padding:12px 48px 12px 144px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.left-cta-info{flex:1;min-width:0}
+.left-cta-price{font-size:17px;font-weight:500;line-height:1.2;color:#0c0c0d;font-family:var(--font-main)}
+.left-cta-price .old-price{font-size:13px;font-weight:400;color:#6e6e6e;text-decoration:line-through;margin-right:4px}
+.left-cta-sub{font-size:11px;color:#6e6e6e;font-weight:400;font-family:var(--font-main);margin-top:2px}
+.left-cta-btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 24px;background:#0c0c0d;color:#fff;font-size:15px;font-weight:500;border-radius:999px;text-decoration:none;white-space:nowrap;transition:opacity .15s;font-family:var(--font-main);flex-shrink:0;border:none;outline:none;cursor:pointer}
+.left-cta-btn:hover{opacity:.85}
+.shipping-notice{background:#f1fcf1;border-radius:12px;padding:20px;margin-bottom:40px;display:flex;flex-direction:column;gap:12px}
+.shipping-notice-title{font-size:17px;font-weight:500;display:flex;align-items:center;gap:8px;color:#0c0c0d;line-height:1.4}
+.shipping-notice-title svg{width:26px;height:26px;flex-shrink:0}
+.shipping-notice-items{display:flex;flex-direction:column;gap:8px}
+.shipping-notice-item{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:400;color:#2d2d2e;line-height:1.4}
+.shipping-notice-item svg{width:22px;height:22px;flex-shrink:0;color:var(--huel-green-dark)}
+.shipping-notice-item .caption{font-size:12px;color:#6e6e6e;font-weight:400}
+.newsletter-section{background:#fff;color:#0c0c0d;border-radius:12px;padding:32px 18px 16px;margin-top:28px;margin-bottom:24px;text-align:center;border:1.5px solid #0c0c0d;display:flex;flex-direction:column;align-items:center;gap:12px}
+.newsletter-icon{width:32px;height:32px;flex-shrink:0;color:#0c0c0d}
+.newsletter-icon svg{width:32px;height:32px}
+.newsletter-text-group{display:flex;flex-direction:column;gap:4px;width:100%;align-items:center}
+.newsletter-title{font-size:18px;font-weight:500;line-height:1.4;color:#0c0c0d;font-family:var(--font-main)}
+.newsletter-desc{font-size:14px;color:#6b6b6b;line-height:1.4;font-weight:400;font-family:var(--font-main)}
+.newsletter-form-group{display:flex;flex-direction:column;gap:8px;align-items:center}
+.newsletter-form{display:flex;gap:12px;width:100%;max-width:405px}
+.newsletter-input{flex:1;min-width:0;padding:8px 16px;height:40px;border:1px solid #a5a5a6;border-radius:8px;background:#fff;color:#0c0c0d;font-size:14px;font-family:var(--font-main);outline:none;transition:border-color .15s;box-sizing:border-box}
+.newsletter-input::placeholder{color:#999}
+.newsletter-input:focus{border-color:#0c0c0d}
+.newsletter-btn{padding:0 24px;height:40px;background:#0c0c0d;color:#fff;font-size:15px;font-weight:500;border:none;border-radius:999px;cursor:pointer;font-family:var(--font-main);white-space:nowrap;transition:opacity .15s;flex-shrink:0}
+.newsletter-btn:hover{opacity:.85}
+.newsletter-note{font-size:9px;color:#6b6b6b;letter-spacing:-0.016em}
+.newsletter-success{display:none;align-items:center;justify-content:center;gap:5px;font-size:11px;font-weight:600;color:var(--huel-green-dark);margin-top:6px}
+.newsletter-success svg{width:14px;height:14px;flex-shrink:0}
+.newsletter-success.visible{display:flex}
+.confetti-container{position:absolute;top:0;left:0;width:100%;height:100%;pointer-events:none;overflow:hidden;z-index:10}
+.confetti{position:absolute;top:-10px;width:8px;height:8px;opacity:0.9;animation:confettiFall 1.5s ease-out forwards}
+@keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(200px) rotate(720deg);opacity:0}}
+.crosssell-section{padding:28px 20px;background:#f8f7f4}
+.reviews-section{padding:32px 20px;background:#f8f7f4}
+.reviews-header{text-align:center;margin-bottom:24px}
+.reviews-tp-row{display:flex;align-items:center;justify-content:center;gap:8px;margin-bottom:14px}
+.reviews-tp-stars-img{height:21px;display:block;flex-shrink:0}
+.reviews-tp-link{font-size:12px;font-weight:400;color:#0c0c0d;text-decoration:underline;font-family:var(--font-main);white-space:nowrap}
+.reviews-headline{font-size:24px;font-weight:500;line-height:1.12;letter-spacing:-0.48px;margin-bottom:6px;color:#0c0c0d}
+.reviews-count{font-size:13px;color:#6e6e6e;font-weight:400;margin-bottom:4px;letter-spacing:-0.16px}
+.reviews-carousel-wrap{position:relative}
+.reviews-carousel{display:flex;align-items:stretch;gap:14px;overflow-x:auto;padding:0 0 14px;-webkit-overflow-scrolling:touch;scrollbar-width:none;scroll-snap-type:x mandatory}
+.reviews-carousel::-webkit-scrollbar{display:none}
+.reviews-controls{display:flex;align-items:center;justify-content:space-between;margin-top:10px}
+.reviews-dots{display:flex;align-items:center;gap:6px}
+.reviews-dot{width:7px;height:7px;border-radius:3.5px;background:rgba(0,0,0,0.25);cursor:pointer;transition:background .2s;flex-shrink:0}
+.reviews-dot.active{background:rgba(0,0,0,0.7)}
+.reviews-nav{display:flex;gap:24px;align-items:center}
+.review-arrow{width:40px;height:40px;border:1.25px solid #4b4b4b;border-radius:999px;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;padding:0;transition:opacity .15s}
+.review-arrow:hover{opacity:.7}
+.review-arrow.hidden{opacity:.3;pointer-events:none}
+.review-arrow svg{width:18px;height:18px;color:#4b4b4b}
+.reviews-dot{width:7px;height:7px;border-radius:50%;background:var(--huel-grey-medium);transition:background .2s,transform .2s;cursor:pointer}
+.reviews-dot.active{background:var(--huel-black);transform:scale(1.2)}
+.review-card{flex:0 0 100%;min-width:300px;background:#fff;border:none;border-radius:8px;padding:32px 24px;scroll-snap-align:start;position:relative;display:flex;flex-direction:column}
+.review-card-body{flex:1;display:flex;flex-direction:column;gap:12px;margin-bottom:24px}
+.review-card-stars{display:flex;gap:3px;margin-bottom:12px}
+.review-card-stars svg{width:20px;height:20px}
+.review-card-title{font-size:16px;font-weight:500;margin-bottom:12px;line-height:1.4;color:#0c0c0d}
+.review-card-text{font-size:16px;color:#444;line-height:1.4;margin-bottom:24px;font-weight:400}
+.review-card-footer{display:flex;flex-direction:column;gap:4px}
+.review-card-name-row{display:flex;align-items:center;gap:6px}
+.review-card-name{font-size:14px;font-weight:400;color:#0c0c0d}
+.review-card-verified{font-size:14px;color:#386641;font-weight:400}
+.review-card-check{width:20px;height:20px;flex-shrink:0}
+.reviews-cta-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:22px}
+.reviews-cta{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 24px;background:#0c0c0d;color:#fff;font-size:15px;font-weight:500;border-radius:999px;text-decoration:none;font-family:var(--font-main);transition:opacity .15s;border:none;white-space:nowrap}
+.reviews-cta:hover{opacity:.85}
+.reviews-write{display:inline-flex;align-items:center;justify-content:center;height:40px;padding:0 24px;background:transparent;color:#0c0c0d;font-size:15px;font-weight:500;border-radius:999px;text-decoration:none;font-family:var(--font-main);transition:opacity .15s;border:1.25px solid #4b4b4b;white-space:nowrap}
+.reviews-write:hover{opacity:.7}
+.crosssell-title{font-size:24px;font-weight:500;text-align:center;margin-bottom:16px;color:#0c0c0d;letter-spacing:-0.48px;line-height:1.12}
+.crosssell-controls{display:none;align-items:center;justify-content:space-between;margin-top:16px}
+.crosssell-dots{display:flex;align-items:center;gap:6px}
+.crosssell-dot{width:8px;height:8px;border-radius:50%;background:#d4d4d4;cursor:pointer;transition:background .2s;flex-shrink:0}
+.crosssell-dot.active{background:#0c0c0d}
+.crosssell-nav{display:flex;gap:24px;align-items:center}
+.crosssell-nav-btn{width:40px;height:40px;border-radius:50%;border:1.25px solid #4b4b4b;background:transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
+.crosssell-nav-btn svg{width:20px;height:20px}
+.crosssell-grid{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:4px}
+.crosssell-grid::-webkit-scrollbar{display:none}
+.crosssell-card{flex:0 0 calc(33.333% - 7px);min-width:130px;background:#fff;border-radius:8px;overflow:hidden;text-decoration:none;color:#0c0c0d}
+.crosssell-card-img-wrap{width:100%;height:180px;background:#f5f2ec;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.crosssell-card-img{width:100%;height:180px;object-fit:contain;display:block}
+.crosssell-card-body{display:flex;flex-direction:column;gap:8px;padding-top:8px}
+.crosssell-card-info{display:flex;flex-direction:column;gap:6px;padding-left:8px}
+.crosssell-card-name{font-size:14px;font-weight:500;line-height:1.4;color:#0c0c0d;letter-spacing:0}
+.crosssell-card-pills{display:flex;gap:4px;align-items:center}
+.crosssell-card-pill{background:#f5f2ec;height:18px;padding:2px 7px;border-radius:999px;font-size:10px;color:#2d2d2e;line-height:14px;white-space:nowrap;font-family:var(--font-main)}
+.crosssell-card-divider{height:1px;background:rgba(208,197,174,0.31);width:100%;flex-shrink:0}
+.crosssell-card-bottom{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:8px;padding-left:8px;padding-right:8px;padding-bottom:8px}
+.crosssell-card-price-wrap{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+.crosssell-card-serving{font-size:10px;color:#2d2d2e;font-family:var(--font-main);line-height:14px;white-space:nowrap}
+.crosssell-card-price{font-size:10px;color:#6e6e6e;font-family:var(--font-main);line-height:14px}
+.crosssell-card-cta{display:flex;align-items:center;justify-content:center;height:28px;width:151px;background:#0c0c0d;color:#fff;font-size:11px;font-weight:500;border-radius:999px;font-family:var(--font-main);text-decoration:none;white-space:nowrap;border:none;cursor:pointer}
+.additional-images{display:flex;flex-direction:column}
+.additional-images img{width:100%;display:block}
+
+/* ── Desktop split-screen ── */
+/* Desktop split layout — always on */
+.page-wrapper{display:flex;flex-direction:column}
+.desktop-split{display:flex;align-items:stretch}
+.desktop-left{flex:1;min-width:0;display:flex;flex-direction:column;overflow:hidden;border-left:1px solid var(--huel-grey-medium);order:2}
+.desktop-left .content{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding-left:40px;padding-right:80px;padding-bottom:40px}
+.desktop-left .content::-webkit-scrollbar{width:4px}
+.desktop-left .content::-webkit-scrollbar-thumb{background:var(--huel-grey-medium);border-radius:2px}
+.desktop-right{flex-shrink:0;overflow-y:auto;width:50vw;order:1}
+.desktop-right .hero{width:100%;position:relative;flex-shrink:0;padding:12px;background:#fff}
+.desktop-right .hero-main-img{width:100%;object-fit:cover;object-position:bottom center;display:block;border-radius:16px}
+.desktop-right .hero-dots{position:static;padding:10px 12px 6px;justify-content:center;background:#fff}
+.desktop-right .hero-arrow-left{left:28px}
+.desktop-right .hero-arrow-right{right:28px}
+.desktop-right .additional-images{display:flex;flex-direction:column}
+.desktop-right .additional-images img{width:100%;display:block}
+.desktop-right .shipping-notice,.desktop-right .newsletter-section{margin-left:24px;margin-right:24px}
+.desktop-right .shipping-notice{margin-top:32px}
+.desktop-right .reviews-headline{font-size:32px;letter-spacing:-0.64px;line-height:1.12}
+.desktop-right .crosssell-title{font-size:32px;letter-spacing:-0.64px;line-height:1.12}
+.desktop-right .crosssell-card-name{font-size:18px;font-weight:500;letter-spacing:0;line-height:1.4}
+.desktop-right .crosssell-card-pill{font-size:12px;height:23px;padding:3px 9px}
+.desktop-right .crosssell-card-price{font-size:12px}
+.desktop-right .crosssell-card-cta{font-size:13px;height:32px;width:auto;padding:0 16px}
+@media(min-width:950px){
+  .benefit-icon{width:24px;height:24px}
+  .benefit-sprite{transform:scale(1.2);transform-origin:center center}
+  .benefit-item span{font-size:16px}
+}
+/* Pinned viewport layout at 1400px+ */
+@media(min-width:1400px){
+  body{overflow:hidden}
+  .page-wrapper{height:100vh;overflow:hidden}
+  .desktop-split{flex:1;min-height:0}
+  .desktop-left .content{padding-left:48px;padding-right:144px}
+  .desktop-right .hero-main-img{width:100%;height:auto}
+}
+.hero-thumbs{display:none}
+.flv-scroll-track-wrap{display:block;margin-top:10px}
+.flv-scroll-track{height:2px;background:rgba(0,0,0,0.1);border-radius:1px;position:relative;overflow:hidden}
+.flv-scroll-thumb{height:100%;background:#0c0c0d;border-radius:1px;position:absolute;left:0;top:0;transition:left .1s,width .1s}
+@media(max-width:949px){
+  body{overflow:auto}
+  .page-wrapper{height:auto;overflow:visible}
+  .desktop-split{flex-direction:column}
+  .desktop-left{overflow:visible;height:auto;min-height:0;border-right:none}
+  .desktop-left .content{overflow:visible;height:auto;min-height:0;padding-left:20px;padding-right:20px;padding-bottom:0}
+  .payment-icons{margin-bottom:0}
+  .desktop-right .shipping-notice{margin-top:40px}
+  .desktop-right .reviews-headline{font-size:24px;letter-spacing:-0.48px}
+  .additional-images{padding-bottom:75px}
+  .left-cta-bar{position:fixed;bottom:0;left:0;right:0;padding:12px 20px;z-index:100}
+  .desktop-right{display:contents}
+  .desktop-right-hero{order:1;width:100%;position:relative}
+  .desktop-left{order:2;width:100%}
+  .desktop-right-sections{order:3;width:100%}
+  .desktop-right .hero{height:auto;padding:0}
+  .desktop-right .hero-main-img{height:auto;border-radius:0}
+  .hero-arrow{width:32px;height:32px}
+  .hero-arrow svg{width:16px;height:16px}
+  .hero-arrow-left,.desktop-right .hero-arrow-left{left:12px}
+  .hero-arrow-right,.desktop-right .hero-arrow-right{right:12px}
+  .hero-dots{display:flex;position:static;padding:10px 0 6px;justify-content:center;gap:6px;background:#fff}
+  .hero-thumbs{display:flex;gap:8px;padding:12px 16px;overflow-x:auto;scrollbar-width:none;background:#fff}
+  .hero-thumbs::-webkit-scrollbar{display:none}
+  .hero-thumb{width:56px;height:56px;flex-shrink:0;border-radius:6px;overflow:hidden;cursor:pointer;border:2px solid transparent;transition:border-color .2s;box-sizing:border-box}
+  .hero-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .hero-thumb.active{border-color:#0c0c0d}
+  .product-title{font-size:32px;letter-spacing:-0.64px}
+  .sub-perk-item{font-size:12px;font-weight:500}
+  .crosssell-card{flex:0 0 167px;width:167px;scroll-snap-align:start}
+  .crosssell-grid{scroll-snap-type:x mandatory}
+  .crosssell-card-img-wrap{height:130px}
+  .crosssell-card-img{height:130px}
+  .crosssell-card-cta{width:calc(100% - 16px)}
+  .crosssell-controls{display:flex}
+  .desktop-right .crosssell-title{font-size:24px;letter-spacing:-0.48px;line-height:1.12}
+  .desktop-right .crosssell-card-name{font-size:14px;font-weight:500;letter-spacing:0;line-height:1.4}
+  .desktop-right .crosssell-card-pill{font-size:10px;height:18px;padding:2px 7px}
+  .desktop-right .crosssell-card-price{font-size:10px}
+  .desktop-right .crosssell-card-serving{font-size:10px}
+  .desktop-right .crosssell-card-cta{font-size:11px;height:28px;padding:0;width:100%}
+  .crosssell-card-bottom{flex-direction:column;align-items:stretch}
+  .crosssell-card-cta{width:100%}
+}
+</style>
+</head>
+<body>
+<div class="page-wrapper">
+
+  <header class="header">
+    <a href="https://jp.huel.com" target="_blank" rel="noopener"><img class="header-logo" src="https://huel.imgix.net/jp-lp-huel-logo-white/Huel_JPN_Logo_A_White-LARGE%20(2).png" alt="Huel"></a>
+  </header>
+
+  <div class="desktop-split">
+  <div class="desktop-left">
+  <div class="content">
+    <div class="review-bar">
+      <span style="font-weight:700;">4.3</span><span>優秀</span>
+      <div class="review-stars">
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+        <svg class="review-star" viewBox="0 0 24 24" fill="currentColor" style="opacity:.3"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+      </div>
+      <span>400万人以上が愛用中</span>
+    </div>
+    <h1 class="product-title">Huel ブラックエディション</h1>
+    <p class="product-subtitle">低糖質・高たんぱく質完全栄養食 | 17食分｜20食分</p>
+    <div class="benefits-grid">
+      <!-- Row 1 -->
+      <div class="benefit-item">
+        <img class="benefit-icon" src="https://www.figma.com/api/mcp/asset/febd2c55-008d-4a69-bd26-6447bbb2f829" alt="">
+        <span>最大40gのたんぱく質</span>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-sprite" style="background-position:-218px -9px"></div>
+        <span>人工甘味料不使用</span>
+      </div>
+      <!-- Row 2 -->
+      <div class="benefit-item">
+        <img class="benefit-icon" src="https://www.figma.com/api/mcp/asset/5f647b7e-5cfd-460b-8bec-ccdc74264efa" alt="">
+        <span>400kcalカロリー</span>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-sprite" style="background-position:-217px -38px"></div>
+        <span>GMOゼロ<br><small style="font-size:11px;color:#6e6e6e">（遺伝子組み替原料不使用）</small></span>
+      </div>
+      <!-- Row 3 -->
+      <div class="benefit-item">
+        <img class="benefit-icon" src="https://www.figma.com/api/mcp/asset/18a9541e-7c08-481e-a157-10947fa38e22" alt="">
+        <span>リサイクルパッケージ使用</span>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-sprite" style="background-position:-218px -67px"></div>
+        <span>グルテンフリー</span>
+      </div>
+      <!-- Row 4 -->
+      <div class="benefit-item">
+        <img class="benefit-icon" src="https://www.figma.com/api/mcp/asset/2575f2ad-1582-4c99-9272-001fe646ec9a" alt="">
+        <span>豊富な食物繊維</span>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-sprite" style="background-position:-218px -96px"></div>
+        <span>人工着色料不使用</span>
+      </div>
+      <!-- Row 5 -->
+      <div class="benefit-item">
+        <svg class="benefit-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" xmlns="http://www.w3.org/2000/svg">
+          <!-- top hex -->
+          <polygon points="12,3 15.9,5.25 15.9,9.75 12,12 8.1,9.75 8.1,5.25"/>
+          <!-- bottom-left hex -->
+          <polygon points="7,12 10.9,14.25 10.9,18.75 7,21 3.1,18.75 3.1,14.25"/>
+          <!-- bottom-right hex -->
+          <polygon points="17,12 20.9,14.25 20.9,18.75 17,21 13.1,18.75 13.1,14.25"/>
+        </svg>
+        <span>26種類のビタミンミネラル</span>
+      </div>
+      <div class="benefit-item">
+        <div class="benefit-sprite" style="background-position:-218px -124px"></div>
+        <span>ヴィーガン対応</span>
+      </div>
+    </div>
+
+    <div class="section-label" style="margin-top:40px">1. フレーバー＆数量を選ぶ：</div>
+    <div class="flv-rows-wrapper">
+
+      <!-- Standard Format -->
+      <div class="flv-row">
+        <div class="flv-row-header">
+          <span class="flv-row-title">スタンダードフォーマット</span>
+          <span class="flv-row-badge">17食分</span>
+        </div>
+        <div class="flv-cards-outer">
+          <button class="flv-scroll-arrow" id="flv-arrow-std" onclick="flvScrollRight('flv-scroll-std','flv-arrow-std')" aria-label="もっと見る"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="#0c0c0d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="flv-cards-scroll collapsed" id="flv-scroll-std">
+
+            <div class="flv-card flavour-item" data-flavour="Chocolate">
+              <div class="flv-card-img-wrap">
+                <div class="flv-top-badge">人気No.1</div>
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_Chocolate.jpg" alt="チョコレート" onclick="toggleDetail('Chocolate')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Chocolate')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">チョコレート</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Chocolate')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Chocolate',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Chocolate">0</span><button onclick="changeFlv('Chocolate',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Vanilla">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_Vanilla.jpg" alt="バニラ" onclick="toggleDetail('Vanilla')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Vanilla')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">バニラ</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Vanilla')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Vanilla',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Vanilla">0</span><button onclick="changeFlv('Vanilla',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Banana">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_Banana.jpg" alt="バナナ" onclick="toggleDetail('Banana')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Banana')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">バナナ</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Banana')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Banana',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Banana">0</span><button onclick="changeFlv('Banana',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Strawberries & Cream">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_StrawberriesAndCream.jpg" alt="ストロベリークリーム" onclick="toggleDetail('Strawberries &amp; Cream')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Strawberries &amp; Cream')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">ストロベリー クリーム</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Strawberries &amp; Cream')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Strawberries &amp; Cream',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Strawberries & Cream">0</span><button onclick="changeFlv('Strawberries &amp; Cream',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Salted Caramel">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_SaltedCaramel.jpg" alt="ソルテッドキャラメル" onclick="toggleDetail('Salted Caramel')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Salted Caramel')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">ソルテッド キャラメル</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Salted Caramel')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Salted Caramel',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Salted Caramel">0</span><button onclick="changeFlv('Salted Caramel',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Coffee Caramel">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_IcedCoffeeCaramel.jpg" alt="コーヒーキャラメル" onclick="toggleDetail('Coffee Caramel')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Coffee Caramel')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">コーヒー キャラメル</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Coffee Caramel')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Coffee Caramel',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Coffee Caramel">0</span><button onclick="changeFlv('Coffee Caramel',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Unflavoured">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/FlavourPicker_PDP_UnflavouredAndUnsweetened.jpg" alt="ノンフレーバー" onclick="toggleDetail('Unflavoured')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Unflavoured')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">ノンフレーバー</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Unflavoured')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Unflavoured',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Unflavoured">0</span><button onclick="changeFlv('Unflavoured',1)">+</button></div>
+            </div>
+
+          </div>
+        </div>
+        <div class="flv-scroll-track-wrap"><div class="flv-scroll-track"><div class="flv-scroll-thumb" id="flv-scroll-thumb-std"></div></div></div>
+        <img class="flv-detail-img" id="detail-standard" src="" alt="フレーバー詳細">
+      </div>
+
+      <!-- Light Format -->
+      <div class="flv-row">
+        <div class="flv-row-header">
+          <span class="flv-row-title">ライトフォーマット</span>
+          <span class="flv-row-badge">20食分</span>
+        </div>
+        <div class="flv-cards-outer">
+          <button class="flv-scroll-arrow hidden" id="flv-arrow-lt" onclick="flvScrollRight('flv-scroll-lt','flv-arrow-lt')" aria-label="もっと見る"><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="#0c0c0d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="flv-cards-scroll" id="flv-scroll-lt">
+
+            <div class="flv-card flavour-item" data-flavour="Matcha">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/BLACK-EDITION-MATCHA-Flavour-Selctor.jpg" alt="抹茶ラテ" onclick="toggleDetail('Matcha')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Matcha')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">抹茶ラテ</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Matcha')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Matcha',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Matcha">0</span><button onclick="changeFlv('Matcha',1)">+</button></div>
+            </div>
+
+            <div class="flv-card flavour-item" data-flavour="Peach Yoghurt">
+              <div class="flv-card-img-wrap">
+                <img src="https://huel.imgix.net/jp-lp-hero18/FlavourPicker_PDP_PeachYogurt.jpg" alt="ピーチヨーグルト" onclick="toggleDetail('Peach Yoghurt')">
+                <span class="flavour-qty-badge"></span>
+                <button class="flv-info-btn" onclick="toggleDetail('Peach Yoghurt')"><svg width="14" height="14" viewBox="0 0 14 14" fill="none"><circle cx="7" cy="7" r="6" stroke="#999" stroke-width="1.2"/><circle cx="7" cy="4.5" r="1" fill="#999"/><line x1="7" y1="6.5" x2="7" y2="10" stroke="#999" stroke-width="1.2" stroke-linecap="round"/></svg></button>
+              </div>
+              <span class="flv-card-name">ピーチ ヨーグルト</span>
+              <button class="flv-card-add-btn" onclick="addFlv('Peach Yoghurt')">+</button>
+              <div class="flv-card-stepper"><button onclick="changeFlv('Peach Yoghurt',-1)">−</button><span class="flv-card-stepper-qty" id="qty-Peach Yoghurt">0</span><button onclick="changeFlv('Peach Yoghurt',1)">+</button></div>
+            </div>
+
+          </div>
+        </div>
+        <img class="flv-detail-img" id="detail-light" src="" alt="フレーバー詳細">
+      </div>
+
+    </div>
+
+    <div class="section-label" id="purchase-step" style="margin-top:40px">2. 購入方法を選ぶ：</div>
+    <div class="purchase-toggle" id="purchase-toggle">
+      <button class="purchase-btn" id="btn-onetime" onclick="selectPurchase('onetime')">
+        <svg class="purchase-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="purchase-btn-label">通常購入</span>
+        <span class="purchase-btn-price" id="ot-display-price">¥7,475</span>
+        <span class="purchase-btn-per" id="ot-display-per">1食あたり ¥440</span>
+      </button>
+      <button class="purchase-btn active" id="btn-subscription" onclick="selectPurchase('subscription')">
+        <div class="purchase-off-badge">20%オフ</div>
+        <svg class="purchase-btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 2l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        <span class="purchase-btn-label">定期購入</span>
+        <span class="purchase-btn-price" id="sub-display-price">¥5,980</span>
+        <span class="purchase-btn-per" id="sub-display-per">1食あたり ¥352</span>
+      </button>
+    </div>
+      <div class="sub-perks visible" id="sub-perks">
+        <div class="sub-perk-item">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" fill="#2a7d3e"/><path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>いつでもキャンセル、変更、またはスキップ可能</span>
+        </div>
+        <div class="sub-perk-item">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="12" r="10" fill="#2a7d3e"/><path d="M8 12l3 3 5-5" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>Huel+ポイント2倍獲得</span>
+        </div>
+      </div>
+    <div class="sub-frequency visible" id="sub-frequency">
+      <span>定期配送 4週間ごと</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+    </div>
+
+
+    <div class="progress-section" id="progress-section">
+      <div class="progress-bar-wrap">
+        <div class="progress-badge" id="badge-shipping"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg> 最低購入金額</div>
+        <div class="progress-badge" id="badge-freeship"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> 送料無料</div>
+        <div class="progress-track"><div class="progress-fill" id="progress-fill" style="width:0%"></div></div>
+        <div class="progress-labels"><span class="progress-label progress-label-mov">¥7,200</span><span class="progress-label progress-label-freeship">¥9,200</span></div>
+      </div>
+      <div class="shipping-callout" id="shipping-callout"></div>
+    </div>
+
+    <a class="inline-cta-btn" id="inline-cta-link" href="https://jp.huel.com/cart" target="_blank" rel="noopener">カートに+</a>
+
+    <div class="payment-icons">
+      <div class="payment-icon-card"><img src="https://huel.imgix.net/visa%20logo/Visa%20Logo.svg" alt="Visa"></div>
+      <div class="payment-icon-card"><img src="https://huel.imgix.net/mastercard%20logo/Mastercard_logo.webp" alt="Mastercard"></div>
+      <div class="payment-icon-card"><img src="https://huel.imgix.net/apple%20pay%20logo/Apple_Pay_logo.svg.png" alt="Apple Pay"></div>
+      <div class="payment-icon-card"><img src="https://huel.imgix.net/AMEX%20logo/AMEX%20logo.png" alt="Amex"></div>
+      <div class="payment-icon-card"><img src="https://huel.imgix.net/paypal%20logo/paypal-logo-png_seeklogo-249214.png" alt="PayPal"></div>
+    </div>
+
+  </div>
+  <div class="left-cta-bar">
+    <div class="left-cta-info">
+      <div class="left-cta-price"><span class="old-price" id="bottom-old-price"></span><span id="bottom-price">¥5,980</span></div>
+      <div class="left-cta-sub" id="bottom-sub-info">17食分 | 1食 ¥352</div>
+    </div>
+    <button class="left-cta-btn" onclick="document.getElementById('purchase-step').scrollIntoView({behavior:'smooth',block:'start'})">購入オプションを見る</button>
+  </div>
+  </div><!-- /desktop-left -->
+
+  <div class="desktop-right">
+    <div class="desktop-right-hero">
+      <div class="hero">
+        <button class="hero-arrow hero-arrow-left hidden" id="hero-arrow-left" onclick="heroNav(-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></button>
+        <img class="hero-main-img" id="hero-main-img" src="https://huel.imgix.net/jp-lp-hero-1/be-hero-image2.png" alt="Huel ブラックエディション">
+        <button class="hero-arrow hero-arrow-right" id="hero-arrow-right" onclick="heroNav(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+      <div class="hero-thumbs" id="hero-thumbs"></div>
+      <div class="hero-dots" id="hero-dots"></div>
+    </div>
+    <div class="desktop-right-sections">
+    <div class="shipping-notice">
+      <div class="shipping-notice-title">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        配送に関するお知らせ
+      </div>
+      <div class="shipping-notice-items">
+        <div class="shipping-notice-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M12 8v4"/><circle cx="12" cy="16" r="0.5" fill="currentColor"/></svg>
+          全国一律送料700円
+        </div>
+        <div class="shipping-notice-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+          9,200円以上のご注文で送料無料
+        </div>
+        <div class="shipping-notice-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span style="display:flex;flex-direction:column;gap:2px">午後2時までの注文で当日出荷<span class="caption">（祝日・長期休み期間は除く）</span></span>
+        </div>
+        <div class="shipping-notice-item">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/><path d="M12 14l2 2 -2 2"/></svg>
+          日時指定便は購入後指定可能
+        </div>
+      </div>
+    </div>
+
+    <div class="newsletter-section">
+      <div class="newsletter-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+      </div>
+      <div class="newsletter-text-group">
+        <h3 class="newsletter-title">メルマガ登録で<br>10%OFFクーポンをプレゼント</h3>
+        <p class="newsletter-desc">最新フレーバーやおトクなキャンペーンをお届け！</p>
+      </div>
+      <div class="newsletter-form-group">
+        <div class="newsletter-form">
+          <input type="email" class="newsletter-input" placeholder="メールアドレスを入力" id="newsletter-email">
+          <button class="newsletter-btn" id="newsletter-btn" onclick="submitNewsletter()">登録する</button>
+        </div>
+        <p class="newsletter-note">※いつでも配信停止できます。</p>
+      </div>
+      <div class="newsletter-success" id="newsletter-success">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
+        <span>登録完了！クーポンコードをメールでお送りしました。</span>
+      </div>
+    </div>
+  <!-- REVIEWS SECTION -->
+  <div class="reviews-section" id="reviews-section">
+    <div class="reviews-header">
+      <div class="reviews-tp-row">
+        <img class="reviews-tp-stars-img" src="https://cdn.trustpilot.net/brand-assets/4.3.0/stars/stars-4.5.svg" alt="4.5 stars" height="21">
+        <a class="reviews-tp-link" href="https://jp.trustpilot.com/review/huel.com" target="_blank" rel="noopener">27,000件のレビューから4.3</a>
+      </div>
+      <div class="reviews-headline">お客様の声</div>
+      <div class="reviews-count" id="reviews-count">日本語レビュー 128件</div>
+    </div>
+    <div class="reviews-carousel-wrap">
+      <div class="reviews-carousel" id="reviews-carousel"></div>
+    </div>
+    <div class="reviews-controls">
+      <div class="reviews-dots" id="reviews-dots"></div>
+      <div class="reviews-nav">
+        <button class="review-arrow hidden" id="review-arrow-left" onclick="reviewNav(-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></button>
+        <button class="review-arrow" id="review-arrow-right" onclick="reviewNav(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    <div class="reviews-cta-row">
+      <a class="reviews-cta" href="https://jp.trustpilot.com/review/huel.com" target="_blank" rel="noopener">全てのレビューを見る</a>
+      <a class="reviews-write" href="https://jp.trustpilot.com/evaluate/huel.com" target="_blank" rel="noopener">レビューを書く</a>
+    </div>
+  </div>
+
+  <div class="crosssell-section">
+    <h2 class="crosssell-title">その他のオススメ</h2>
+    <div class="crosssell-grid" id="crosssell-grid">
+      <a class="crosssell-card" href="https://jp.huel.com/products/huel" target="_blank" rel="noopener">
+        <div class="crosssell-card-img-wrap"><img class="crosssell-card-img" src="https://huel.imgix.net/jp-lp-crosssell-1/cross-sell1.png" alt="Huel 完全栄養食パウダー"></div>
+        <div class="crosssell-card-body">
+          <div class="crosssell-card-info">
+            <div class="crosssell-card-name">Huel 完全栄養食<br>パウダー</div>
+            <div class="crosssell-card-pills"><span class="crosssell-card-pill">たんぱく質 25g</span><span class="crosssell-card-pill">400 kcal</span></div>
+          </div>
+          <div class="crosssell-card-divider"></div>
+          <div class="crosssell-card-bottom">
+            <div class="crosssell-card-price-wrap">
+              <div class="crosssell-card-price">¥5,435〜</div>
+              <span class="crosssell-card-serving">1食あたり ¥352</span>
+            </div>
+            <span class="crosssell-card-cta">今すぐ購入</span>
+          </div>
+        </div>
+      </a>
+      <a class="crosssell-card" href="https://jp.huel.com/products/huel-complete-protein" target="_blank" rel="noopener">
+        <div class="crosssell-card-img-wrap"><img class="crosssell-card-img" src="https://huel.imgix.net/jp-lp-crosssell-2/cross-sell2.png" alt="Huel 完全栄養プロテイン"></div>
+        <div class="crosssell-card-body">
+          <div class="crosssell-card-info">
+            <div class="crosssell-card-name">Huel 完全栄養<br>プロテイン</div>
+            <div class="crosssell-card-pills"><span class="crosssell-card-pill">たんぱく質 25g</span><span class="crosssell-card-pill">200 kcal</span></div>
+          </div>
+          <div class="crosssell-card-divider"></div>
+          <div class="crosssell-card-bottom">
+            <div class="crosssell-card-price-wrap">
+              <div class="crosssell-card-price">¥3,640〜</div>
+              <span class="crosssell-card-serving">1食あたり ¥182</span>
+            </div>
+            <span class="crosssell-card-cta">今すぐ購入</span>
+          </div>
+        </div>
+      </a>
+      <a class="crosssell-card" href="https://jp.huel.com/products/huel-ready-to-drink" target="_blank" rel="noopener">
+        <div class="crosssell-card-img-wrap"><img class="crosssell-card-img" src="https://huel.imgix.net/jp-lp-crosssell-3/cross-sell3.png" alt="Huel 完全栄養ボトルドリンク"></div>
+        <div class="crosssell-card-body">
+          <div class="crosssell-card-info">
+            <div class="crosssell-card-name">Huel 完全栄養<br>ボトルドリンク</div>
+            <div class="crosssell-card-pills"><span class="crosssell-card-pill">たんぱく質 25g</span><span class="crosssell-card-pill">200 kcal</span></div>
+          </div>
+          <div class="crosssell-card-divider"></div>
+          <div class="crosssell-card-bottom">
+            <div class="crosssell-card-price-wrap">
+              <div class="crosssell-card-price">¥6,120〜</div>
+              <span class="crosssell-card-serving">1食あたり ¥408</span>
+            </div>
+            <span class="crosssell-card-cta">今すぐ購入</span>
+          </div>
+        </div>
+      </a>
+    </div>
+    <div class="crosssell-controls" id="crosssell-controls">
+      <div class="crosssell-dots" id="crosssell-dots">
+        <span class="crosssell-dot active" data-idx="0"></span>
+        <span class="crosssell-dot" data-idx="1"></span>
+        <span class="crosssell-dot" data-idx="2"></span>
+      </div>
+      <div class="crosssell-nav">
+        <button class="crosssell-nav-btn" id="crosssell-prev" onclick="crosssellNav(-1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5"/><path d="M11 6l-6 6 6 6"/></svg></button>
+        <button class="crosssell-nav-btn" id="crosssell-next" onclick="crosssellNav(1)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+  </div>
+
+  <div class="additional-images">
+    <img src="https://huel.imgix.net/jp-lp-info1/9.png" alt="Huel 情報">
+    <img src="https://huel.imgix.net/jp-lp-info2/10.png" alt="Huel 情報">
+    <img src="https://huel.imgix.net/jp-lp-hero-7/premium-be-mobile1.png" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-8/premium-be-mobile2.png?fit=fill&auto=format" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-9/premium-be-mobile4.png" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-10/premium-be-mobile3.png" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-11/premium-be-mobile5.png" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-12/premium-be-mobile6.png" alt="Huel BE">
+    <img src="https://huel.imgix.net/jp-lp-hero-13/premium-be-mobile7.png" alt="Huel BE">
+  </div>
+  </div><!-- /desktop-right-sections -->
+  </div><!-- /desktop-right -->
+  </div><!-- /desktop-split -->
+
+</div>
+
+
+<script>
+
+var OT17=7475,SUB17=5980,OT20=6875,SUB20=5500,MAX_FL=5;
+
+var FC={
+  'Chocolate':{v:'42990584954937',m:17,ot:OT17,sub:SUB17},
+  'Vanilla':{v:'42990584987705',m:17,ot:OT17,sub:SUB17},
+  'Banana':{v:'42990584922169',m:17,ot:OT17,sub:SUB17},
+  'Strawberries & Cream':{v:'42990585249849',m:17,ot:OT17,sub:SUB17},
+  'Salted Caramel':{v:'42990585118777',m:17,ot:OT17,sub:SUB17},
+  'Coffee Caramel':{v:'42990585020473',m:17,ot:OT17,sub:SUB17},
+  'Unflavoured':{v:'42990585151545',m:17,ot:OT17,sub:SUB17},
+  'Matcha':{v:'44843238686777',m:20,ot:OT20,sub:SUB20},
+  'Peach Yoghurt':{v:'PLACEHOLDER_PEACH_YOGHURT_ID',m:20,ot:OT20,sub:SUB20}
+};
+
+var FN={
+  'Chocolate':'チョコレート','Vanilla':'バニラ','Banana':'バナナ',
+  'Strawberries & Cream':'ストロベリークリーム','Salted Caramel':'ソルテッドキャラメル',
+  'Coffee Caramel':'コーヒーキャラメル','Unflavoured':'ノンフレーバー',
+  'Matcha':'抹茶ラテ','Peach Yoghurt':'ピーチヨーグルト'
+};
+
+var DI={
+  'Chocolate':'https://huel.imgix.net/jp-lp-flv-cho2/jp-lp-flv-cho.png',
+  'Vanilla':'https://huel.imgix.net/jp-lp-flv-van/jp-lp-flv-van.png',
+  'Banana':'https://huel.imgix.net/jp-lp-flv-van/jp-lp-flv-ban.png',
+  'Strawberries & Cream':'https://huel.imgix.net/jp-lp-flv-stc/jp-lp-flv-stc.png',
+  'Salted Caramel':'https://huel.imgix.net/jp-lp-flv-sal/jp-lp-flv-sal.png',
+  'Coffee Caramel':'https://huel.imgix.net/jp-lp-flv-cof./jp-lp-flv-cof.png',
+  'Unflavoured':'https://huel.imgix.net/jp-lp-flv-non/jp-lp-flv-non.png',
+  'Matcha':'https://huel.imgix.net/jp-lp-flv-mat2/jp-lp-flv-mat.png',
+  'Peach Yoghurt':'https://huel.imgix.net/jp-lp-flv-peach2/jp-lp-flv-peach.png'
+};
+
+var LIGHT=['Matcha','Peach Yoghurt'];
+var fq={'Chocolate':1},cp='subscription',actStd=null,actLt=null;
+
+function isLight(f){return LIGHT.indexOf(f)!==-1}
+function getImgEl(f){return document.getElementById(isLight(f)?'detail-light':'detail-standard')}
+
+function showDetail(f){
+  var el=getImgEl(f);
+  if(!el||!DI[f])return;
+  el.src=DI[f];
+  el.classList.add('visible');
+  if(isLight(f)){actLt=f}else{actStd=f}
+}
+
+function toggleFlvRow(scrollId,btnId,label){
+  var sc=document.getElementById(scrollId),btn=document.getElementById(btnId);
+  var expanded=sc.classList.toggle('collapsed')=== false;
+  btn.classList.toggle('expanded',expanded);
+  btn.querySelector('span').textContent=expanded?'閉じる':label;
+}
+
+function getInfoBadge(f){
+  var cards=document.querySelectorAll('.flavour-item');
+  for(var i=0;i<cards.length;i++){
+    var name=cards[i].getAttribute('data-flavour');
+    if(name===f)return cards[i].querySelector('.flv-card-badge-info');
+  }
+  return null;
+}
+function getFlavourItem(f){
+  var cards=document.querySelectorAll('.flavour-item');
+  for(var i=0;i<cards.length;i++){if(cards[i].getAttribute('data-flavour')===f)return cards[i];}
+  return null;
+}
+function flvScrollRight(scrollId,arrowId){
+  var el=document.getElementById(scrollId);
+  if(!el)return;
+  el.scrollBy({left:96,behavior:'smooth'});
+}
+function flvUpdateArrow(scrollId,arrowId){
+  var el=document.getElementById(scrollId);
+  var arrow=document.getElementById(arrowId);
+  if(!el||!arrow)return;
+  var atEnd=el.scrollLeft+el.clientWidth>=el.scrollWidth-4;
+  arrow.classList.toggle('hidden',atEnd);
+  var outer=el.parentElement;
+  if(outer)outer.classList.toggle('at-end',atEnd);
+}
+document.addEventListener('DOMContentLoaded',function(){
+  ['std','lt'].forEach(function(k){
+    var el=document.getElementById('flv-scroll-'+k);
+    var arrowId='flv-arrow-'+k;
+    if(el){
+      flvUpdateArrow('flv-scroll-'+k,arrowId);
+      el.addEventListener('scroll',function(){flvUpdateArrow('flv-scroll-'+k,arrowId);});
+    }
+  });
+});
+function toggleDetail(f){
+  var el=getImgEl(f);
+  if(!el)return;
+  var cur=isLight(f)?actLt:actStd;
+  var prevItem=cur?getFlavourItem(cur):null;
+  var item=getFlavourItem(f);
+  if(prevItem&&prevItem!==item)prevItem.classList.remove('detail-active');
+  if(cur===f){
+    el.classList.remove('visible');
+    if(item)item.classList.remove('detail-active');
+    if(isLight(f)){actLt=null}else{actStd=null}
+  }else{
+    el.src=DI[f]||'';
+    el.classList.add('visible');
+    if(item)item.classList.add('detail-active');
+    if(isLight(f)){actLt=f}else{actStd=f}
+  }
+}
+
+function addFlv(n){
+  if(!fq[n])fq[n]=0;
+  if(fq[n]>=MAX_FL)return;
+  fq[n]++;
+  updateUI();
+}
+
+function changeFlv(n,d){
+  if(!fq[n])fq[n]=0;
+  fq[n]=Math.max(0,Math.min(MAX_FL,fq[n]+d));
+  if(fq[n]===0)delete fq[n];
+  updateUI();
+}
+
+function selectPurchase(t){
+  cp=t;
+  document.getElementById('btn-onetime').classList.toggle('active',t==='onetime');
+  document.getElementById('btn-subscription').classList.toggle('active',t==='subscription');
+  var isSub=t==='subscription';
+  var sp=document.getElementById('sub-perks'),sf=document.getElementById('sub-frequency');
+  if(sp)sp.classList.toggle('visible',isSub);
+  if(sf)sf.classList.toggle('visible',isSub);
+  updateUI();
+}
+
+function fmt(n){return'¥'+Math.round(n).toLocaleString('ja-JP')}
+
+function getTotals(){
+  var o=0,s=0,ml=0,bg=0;
+  for(var f in fq){var q=fq[f],c=FC[f];if(c&&q>0){o+=q*c.ot;s+=q*c.sub;ml+=q*c.m;bg+=q}}
+  return{ot:o,sub:s,meals:ml,bags:bg}
+}
+
+function getTotalQty(){var t=0;for(var f in fq)t+=fq[f];return t}
+
+function updateUI(){
+  var tq=getTotalQty(),isSub=cp==='subscription';
+
+  document.querySelectorAll('.flavour-item').forEach(function(el){
+    var n=el.dataset.flavour,q=fq[n]||0;
+    var qe=document.getElementById('qty-'+n),b=el.querySelector('.flavour-qty-badge');
+    if(q>0){el.classList.add('has-qty');if(b)b.textContent=q;if(qe)qe.textContent=q}
+    else{el.classList.remove('has-qty');if(qe)qe.textContent='0'}
+  });
+
+  var T=getTotals();
+
+  var ot=tq>0?T.ot:OT17,sub=tq>0?T.sub:SUB17,ml=tq>0?T.meals:17;
+  var opp=Math.round(ot/ml),spp=Math.round(sub/ml);
+
+  document.getElementById('ot-display-price').textContent=fmt(ot);
+  document.getElementById('ot-display-per').textContent='1食あたり '+fmt(opp);
+  document.getElementById('sub-display-price').textContent=fmt(sub);
+  document.getElementById('sub-display-per').textContent='1食あたり '+fmt(spp);
+
+  var dp=isSub?sub:ot,dpp=isSub?spp:opp,dop=isSub?ot:null;
+  document.getElementById('bottom-price').textContent=fmt(dp);
+  document.getElementById('bottom-old-price').textContent=dop?fmt(dop):'';
+  document.getElementById('bottom-old-price').style.display=dop?'inline':'none';
+  document.getElementById('bottom-sub-info').textContent=ml+'食分 | 1食 '+fmt(dpp);
+
+  var cp2=[];
+  for(var fl in fq){var c=FC[fl];if(fq[fl]>0&&c&&!c.v.startsWith('PLACEHOLDER'))cp2.push(c.v+':'+fq[fl])}
+  var cs=cp2.length>0?cp2.join(','):FC['Chocolate'].v+':1';
+  var url='https://jp.huel.com/cart/'+cs+'?storefront=true';
+  if(isSub)url+='&ordertype=subscription&frequency=4';
+  var bc=document.getElementById('bottom-cta-link');if(bc)bc.href=url;
+  var ic=document.getElementById('inline-cta-link');if(ic)ic.href=url;
+
+  var MOV=7200,FS=9200;
+  var ps=document.getElementById('progress-section'),pf=document.getElementById('progress-fill');
+  var bm=document.getElementById('badge-shipping'),bf=document.getElementById('badge-freeship');
+  var sc=document.getElementById('shipping-callout');
+  var raw=tq>0?(isSub?T.sub:T.ot):0;
+  if(ic)ic.classList.toggle('disabled',raw<MOV);
+
+  ps.classList.add('visible');
+  var fp;
+  if(raw<=MOV){fp=(raw/MOV)*50}else{fp=50+((raw-MOV)/(FS-MOV))*50}
+  fp=Math.min(fp,100);
+  pf.style.width=fp+'%';
+  pf.className=raw<MOV?'progress-fill below-mov':'progress-fill';
+  bm.className=raw>=MOV?'progress-badge unlocked':'progress-badge';
+  bf.className=raw>=FS?'progress-badge unlocked':'progress-badge';
+  if(raw>=FS){
+    sc.className='shipping-callout free visible';
+    sc.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg> 送料無料が適用されました！';
+  }else if(raw>=MOV){
+    sc.className='shipping-callout threshold visible';
+    sc.innerHTML='あと '+fmt(FS-raw)+' で送料無料<br><span style="color:var(--huel-grey-text);font-weight:500">（送料700円）</span>';
+  }else{
+    sc.className='shipping-callout threshold visible';
+    sc.innerHTML='あと '+fmt(MOV-raw)+' で最低注文金額に到達<br><span style="color:var(--huel-grey-text);font-weight:500">（送料700円）</span>';
+  }
+}
+
+// ─── TRUSTPILOT REVIEWS ───
+(function(){
+  var REVIEWS_JSON_URL = null;
+
+  var fallbackData = {
+    score: 4.3,
+    totalReviews: 128,
+    reviews: [
+      {title:'腹持ちの良さが最高',text:'腹持ちが、物凄く良い！！液体なのにお腹一杯になるのが信じられないくらいだ。',name:'斎藤俊博',date:'2025-08-30',stars:5},
+      {title:'忙しい日々に',text:'栄養価が非常に優れているにも関わらず、一食の値段を300円程度で抑えられることが非常に助かります。食事や調理、食材の調達諸々に費やしてきた時間を短縮できるため時間に余裕のない人に特にオススメできます！',name:'タリュウ',date:'2025-04-12',stars:5},
+      {title:'仕事の関係で遅めの夕飯',text:'仕事の関係で遅めの夕飯になることが多いので、手軽に栄養がとれるHuelはとても助かります。',name:'尚人山口',date:'2025-10-22',stars:4},
+      {title:'朝食にぴったり',text:'通勤電車内で体調が悪くなるので朝食をとらない生活が長かったのですが、こちらは手軽で体調も悪くならないので嬉しいです。ブラックエディションの通常版だと1回の量が多いので、少量バージョン(？)はちょっと嬉しいです。',name:'おとかめ',date:'2025-10-01',stars:5}
+    ]
+  };
+
+  function renderReviews(data){
+    var carousel=document.getElementById('reviews-carousel');
+    var dotsEl=document.getElementById('reviews-dots');
+    if(!carousel)return;
+    var html='';
+    data.reviews.forEach(function(r){
+      var starsHtml='<img src="https://cdn.trustpilot.net/brand-assets/4.3.0/stars/stars-'+r.stars+'.svg" alt="'+r.stars+' stars" style="height:20px;display:block">';
+      var d=new Date(r.date);
+      var dateStr=d.getFullYear()+'年'+(d.getMonth()+1)+'月'+d.getDate()+'日';
+      html+='<div class="review-card"><div class="review-card-body"><div class="review-card-stars">'+starsHtml+'</div><div class="review-card-title">'+r.title+'</div><div class="review-card-text">'+r.text+'</div></div><div class="review-card-footer"><div class="review-card-name-row"><span class="review-card-name">'+r.name+'</span><svg class="review-card-check" viewBox="0 0 24 24" fill="#00b67a"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div><span class="review-card-verified">認証済み</span></div></div>';
+    });
+    carousel.innerHTML=html;
+
+    // Build dots
+    if(dotsEl){
+      var dotsHtml='';
+      for(var i=0;i<data.reviews.length;i++){
+        dotsHtml+='<span class="reviews-dot'+(i===0?' active':'')+'" data-idx="'+i+'"></span>';
+      }
+      dotsEl.innerHTML=dotsHtml;
+      dotsEl.querySelectorAll('.reviews-dot').forEach(function(dot){
+        dot.addEventListener('click',function(){
+          var idx=parseInt(this.dataset.idx);
+          reviewGoTo(idx);
+        });
+      });
+    }
+
+    var scoreEl=document.getElementById('reviews-score');
+    var countEl=document.getElementById('reviews-count');
+    if(scoreEl)scoreEl.textContent=data.score.toFixed(1);
+    if(countEl)countEl.textContent='日本語レビュー '+data.totalReviews.toLocaleString('ja-JP')+'件';
+
+    // Initialize arrows after render
+    initReviewArrows();
+  }
+
+  if(REVIEWS_JSON_URL){
+    fetch(REVIEWS_JSON_URL)
+      .then(function(r){return r.json()})
+      .then(function(data){renderReviews(data)})
+      .catch(function(){renderReviews(fallbackData)});
+  }else{
+    renderReviews(fallbackData);
+  }
+})();
+
+// ─── REVIEW CAROUSEL NAVIGATION ───
+function getReviewIndex(){
+  var carousel=document.getElementById('reviews-carousel');
+  if(!carousel)return 0;
+  var cards=carousel.querySelectorAll('.review-card');
+  if(!cards.length)return 0;
+  var sl=carousel.scrollLeft;
+  var best=0,bestDist=Infinity;
+  cards.forEach(function(c,i){
+    var dist=Math.abs(c.offsetLeft-sl);
+    if(dist<bestDist){bestDist=dist;best=i}
+  });
+  return best;
+}
+
+function reviewGoTo(idx){
+  var carousel=document.getElementById('reviews-carousel');
+  if(!carousel)return;
+  var cards=carousel.querySelectorAll('.review-card');
+  if(idx<0||idx>=cards.length)return;
+  cards[idx].scrollIntoView({behavior:'smooth',inline:'start',block:'nearest'});
+}
+
+window.reviewNav=function(d){
+  var cur=getReviewIndex();
+  reviewGoTo(cur+d);
+};
+
+function updateReviewArrows(){
+  var carousel=document.getElementById('reviews-carousel');
+  var al=document.getElementById('review-arrow-left');
+  var ar=document.getElementById('review-arrow-right');
+  var dotsEl=document.getElementById('reviews-dots');
+  if(!carousel||!al||!ar)return;
+  var sw=carousel.scrollWidth-carousel.clientWidth;
+  al.classList.toggle('hidden',carousel.scrollLeft<=5);
+  ar.classList.toggle('hidden',carousel.scrollLeft>=sw-5);
+  // Update dots
+  if(dotsEl){
+    var idx=getReviewIndex();
+    dotsEl.querySelectorAll('.reviews-dot').forEach(function(dot,i){
+      dot.classList.toggle('active',i===idx);
+    });
+  }
+}
+
+function initReviewArrows(){
+  var carousel=document.getElementById('reviews-carousel');
+  if(!carousel)return;
+  carousel.addEventListener('scroll',updateReviewArrows);
+  window.addEventListener('resize',updateReviewArrows);
+  // Swipe support
+  var sx=0;
+  carousel.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  carousel.addEventListener('touchend',function(e){
+    var diff=sx-e.changedTouches[0].clientX;
+    if(Math.abs(diff)>50){
+      if(diff>0)reviewNav(1);
+      else reviewNav(-1);
+    }
+  },{passive:true});
+  setTimeout(updateReviewArrows,150);
+}
+
+// Hero slider
+(function(){
+  var imgs=[
+    'https://huel.imgix.net/jp-lp-hero-1/be-hero-image2.png',
+    'https://huel.imgix.net/jp-lp-hero-4/6.png',
+    'https://huel.imgix.net/jp-lp-hero-7/premium-be-mobile1.png',
+    'https://huel.imgix.net/jp-lp-hero-8/premium-be-mobile2.png?fit=fill&auto=format',
+    'https://huel.imgix.net/jp-lp-hero-9/premium-be-mobile4.png',
+    'https://huel.imgix.net/jp-lp-hero-10/premium-be-mobile3.png',
+    'https://huel.imgix.net/jp-lp-hero-11/premium-be-mobile5.png',
+    'https://huel.imgix.net/jp-lp-hero-12/premium-be-mobile6.png',
+    'https://huel.imgix.net/jp-lp-hero-13/premium-be-mobile7.png',
+    'https://huel.imgix.net/jp-lp-hero-14/Screenshot%202026-03-19%20at%2011.08.56.png',
+    'https://huel.imgix.net/jp-lp-hero-16/Screenshot%202026-03-19%20at%2011.09.17.png',
+    'https://huel.imgix.net/jp-lp-hero-15/Screenshot%202026-03-19%20at%2011.09.34.png',
+    'https://huel.imgix.net/jp-lp-hero-17/Screenshot%202026-03-19%20at%2011.09.50.png',
+    'https://huel.imgix.net/jp-lp-hero-18/Screenshot%202026-03-19%20at%2011.12.39.png'
+  ];
+  var mi=document.getElementById('hero-main-img'),dc=document.getElementById('hero-dots'),tc=document.getElementById('hero-thumbs');
+  var al=document.getElementById('hero-arrow-left'),ar=document.getElementById('hero-arrow-right'),ci=0;
+  function upArr(){al.classList.toggle('hidden',ci===0);ar.classList.toggle('hidden',ci===imgs.length-1)}
+  function go(i){ci=i;mi.src=imgs[ci];document.querySelectorAll('.hero-dot').forEach(function(d,j){d.classList.toggle('active',j===ci)});document.querySelectorAll('.hero-thumb').forEach(function(t,j){t.classList.toggle('active',j===ci)});upArr()}
+  window.heroNav=function(d){var n=ci+d;if(n>=0&&n<imgs.length)go(n)};
+  imgs.forEach(function(s,i){
+    var d=document.createElement('div');d.className='hero-dot'+(i===0?' active':'');d.addEventListener('click',function(){go(i)});dc.appendChild(d);
+    var t=document.createElement('div');t.className='hero-thumb'+(i===0?' active':'');var img=document.createElement('img');img.src=s;t.appendChild(img);t.addEventListener('click',function(){go(i)});tc.appendChild(t);
+  });
+  var sx=0;
+  mi.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  mi.addEventListener('touchend',function(e){var d=sx-e.changedTouches[0].clientX;if(Math.abs(d)>50){if(d>0&&ci<imgs.length-1)go(ci+1);else if(d<0&&ci>0)go(ci-1)}},{passive:true});
+})();
+
+// Scroll arrows & track
+(function(){
+  function initTrack(sid,tid){
+    var s=document.getElementById(sid),t=document.getElementById(tid);
+    if(!s||!t)return;
+    function u(){var sw=s.scrollWidth-s.clientWidth;if(sw<=0){t.style.width='100%';t.style.transform='translateX(0)';return}var wp=(s.clientWidth/s.scrollWidth)*100,sp=s.scrollLeft/sw,tw=t.parentElement.clientWidth,tw2=(wp/100)*tw;t.style.width=wp+'%';t.style.transform='translateX('+(sp*(tw-tw2))+'px)'}
+    s.addEventListener('scroll',u);window.addEventListener('resize',u);setTimeout(u,100);
+  }
+  function initArr(sid){
+    var s=document.getElementById(sid),sf=sid.split('-').pop();
+    var lb=document.getElementById('flavour-arrow-left-'+sf),rb=document.getElementById('flavour-arrow-right-'+sf);
+    if(!s||!lb||!rb)return;
+    function u(){var sw=s.scrollWidth-s.clientWidth;lb.classList.toggle('hidden',s.scrollLeft<=5);rb.classList.toggle('hidden',s.scrollLeft>=sw-5)}
+    s.addEventListener('scroll',u);window.addEventListener('resize',u);setTimeout(u,150);
+  }
+  window.scrollFlavour=function(sid,d){var s=document.getElementById(sid);if(s)s.scrollBy({left:d*180,behavior:'smooth'})};
+  initTrack('flavour-scroller-17','flavour-scroll-thumb-17');
+  function initFlvTrack(scrollId,thumbId){
+    var s=document.getElementById(scrollId),t=document.getElementById(thumbId);
+    if(!s||!t)return;
+    function u(){var sw=s.scrollWidth-s.clientWidth;if(sw<=0){t.style.width='100%';t.style.left='0';return};var wp=(s.clientWidth/s.scrollWidth)*100;var sp=s.scrollLeft/sw;var tw=t.parentElement.clientWidth;var tw2=(wp/100)*tw;t.style.width=wp+'%';t.style.left=(sp*(tw-tw2))+'px'}
+    s.addEventListener('scroll',u);window.addEventListener('resize',u);setTimeout(u,200);
+  }
+  initFlvTrack('flv-scroll-std','flv-scroll-thumb-std');
+  initFlvTrack('flv-scroll-lt','flv-scroll-thumb-lt');
+  initArr('flavour-scroller-17');
+})();
+
+updateUI();
+
+function submitNewsletter(){
+  var e=document.getElementById('newsletter-email'),b=document.getElementById('newsletter-btn'),s=document.getElementById('newsletter-success');
+  if(!e.value||!e.value.includes('@')){e.style.borderColor='#e74c3c';return}
+  b.textContent='送信中...';b.disabled=true;
+  setTimeout(function(){
+    document.querySelector('.newsletter-form').style.display='none';
+    document.querySelector('.newsletter-note').style.display='none';
+    s.classList.add('visible');
+    launchConfetti();
+  },800);
+}
+
+function launchConfetti(){
+  var section=document.querySelector('.newsletter-section');
+  var container=document.createElement('div');
+  container.className='confetti-container';
+  section.appendChild(container);
+  var colors=['#FFD700','#FF6B6B','#4ECDC4','#45B7D1','#96CEB4','#FFEAA7','#DDA0DD','#98D8C8','#F7DC6F','#BB8FCE'];
+  var shapes=['circle','square','rect'];
+  for(var i=0;i<40;i++){
+    var c=document.createElement('div');
+    c.className='confetti';
+    var shape=shapes[Math.floor(Math.random()*shapes.length)];
+    var color=colors[Math.floor(Math.random()*colors.length)];
+    c.style.left=Math.random()*100+'%';
+    c.style.background=color;
+    c.style.animationDelay=Math.random()*0.5+'s';
+    c.style.animationDuration=(1+Math.random()*1.5)+'s';
+    if(shape==='circle'){c.style.borderRadius='50%'}
+    else if(shape==='rect'){c.style.width='4px';c.style.height='10px'}
+    c.style.width=(5+Math.random()*6)+'px';
+    c.style.height=(5+Math.random()*6)+'px';
+    container.appendChild(c);
+  }
+  setTimeout(function(){container.remove()},3000);
+}
+
+  // Crosssell carousel nav
+  window.crosssellNav=function(d){
+    var grid=document.getElementById('crosssell-grid');
+    if(!grid)return;
+    var cards=grid.querySelectorAll('.crosssell-card');
+    if(!cards.length)return;
+    var cardW=cards[0].offsetWidth+10;
+    var total=cards.length;
+    var idx=Math.round(grid.scrollLeft/cardW);
+    var next=Math.max(0,Math.min(total-1,idx+d));
+    grid.scrollTo({left:next*cardW,behavior:'smooth'});
+  };
+  (function(){
+    var grid=document.getElementById('crosssell-grid');
+    var dots=document.querySelectorAll('.crosssell-dot');
+    if(!grid||!dots.length)return;
+    var cards=grid.querySelectorAll('.crosssell-card');
+    grid.addEventListener('scroll',function(){
+      var cardW=cards[0]?cards[0].offsetWidth+10:1;
+      var idx=Math.round(grid.scrollLeft/cardW);
+      dots.forEach(function(d,i){d.classList.toggle('active',i===idx)});
+    });
+    dots.forEach(function(dot){
+      dot.addEventListener('click',function(){
+        var i=parseInt(dot.dataset.idx);
+        var cardW=cards[0]?cards[0].offsetWidth+10:1;
+        grid.scrollTo({left:i*cardW,behavior:'smooth'});
+      });
+    });
+  })();
+
+  // ── Desktop linked scroll: purchase bottom → gallery scrolls ──
+  (function(){
+    function initLinkedScroll(){
+      if(window.innerWidth < 950) return;
+      var purchase = document.querySelector('.desktop-left .content');
+      var gallery  = document.querySelector('.desktop-right');
+      if(!purchase || !gallery) return;
+
+      purchase.addEventListener('wheel', function(e){
+        var atBottom = purchase.scrollTop + purchase.clientHeight >= purchase.scrollHeight - 2;
+        var atTop    = purchase.scrollTop <= 0;
+        if(e.deltaY > 0 && atBottom){
+          e.preventDefault();
+          gallery.scrollBy({top: e.deltaY * 1.5, behavior:'auto'});
+        } else if(e.deltaY < 0 && atTop && gallery.scrollTop > 0){
+          e.preventDefault();
+          gallery.scrollBy({top: e.deltaY * 1.5, behavior:'auto'});
+        }
+      }, {passive: false});
+    }
+    document.addEventListener('DOMContentLoaded', initLinkedScroll);
+  })();
+</script>
+</body>
+</html>
